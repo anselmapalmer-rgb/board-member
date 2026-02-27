@@ -17,3 +17,45 @@ height:100%;
 img{
     width:100%;
 }
+#potato {
+  width: 70%;
+  height: auto;
+  text-align: center;
+  margin: auto;
+}
+
+#potato h1 {
+  font-size: 70px;
+}
+body {
+  font-family: "Comfortaa", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+#potato p {
+  font-size: 30px;
+  color: rgb(53, 47, 47);
+}
+#light {
+  width: 80%;
+  /* border: 1px solid red; */
+  height: 350px;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+#inner1 {
+  width: 40%;
+  height: 80%;
+  /* border: 1px solid blue; */
+  text-align: center;
+  border-right: 1px solid gray;
+}
+#inner2 {
+  width: 50%;
+  height: 80%;
+  /* border: 1px solid orange; */
+  font-size: 18px;
+}
+
